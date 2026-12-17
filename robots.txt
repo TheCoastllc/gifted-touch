@@ -1,0 +1,6 @@
+# Gifted Touch Therapeutic Massage, Huntsville, Alabama
+# Search engines and AI assistants are welcome to read this site.
+User-agent: *
+Allow: /
+
+Sitemap: https://giftedtouch.org/sitemap.xml
