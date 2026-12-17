@@ -67,6 +67,11 @@
     "longitude": -86.60712
    },
    "hasMap": "https://www.google.com/maps?cid=11385066866203335072",
+   "openingHoursSpecification": [
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Monday", "opens": "12:00", "closes": "17:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Thursday"], "opens": "08:00", "closes": "17:00"},
+    {"@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "13:00"}
+   ],
    "sameAs": [
     "https://www.google.com/maps?cid=11385066866203335072",
     "https://www.yelp.com/biz/gifted-touch-therapeutic-massage-huntsville",
@@ -337,6 +342,22 @@
      "acceptedAnswer": {
       "@type": "Answer",
       "text": "Book online anytime, call or text 256.326.0890 or 256.898.5070, or email gifted70touch@gmail.com. Booking in advance is recommended to secure your preferred date and time."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are your hours?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Gifted Touch is open by appointment only: Monday 12 to 5 pm, Tuesday through Thursday 8 am to 5 pm, and Friday 8 am to 1 pm. The studio is closed Saturday and Sunday. Book online anytime, or call or text 256.326.0890."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do you take insurance, HSA or FSA?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. HSA and FSA cards are accepted, and insurance clients are welcome, including eligible Oakwood University employees on WebTPA plans and other insurance plans that cover massage. Coverage varies by plan, so please check your benefits with your insurer before your visit."
      }
     },
     {
@@ -685,8 +706,8 @@ h1.play .br{animation:breathIn .5s .9s both}
 .price-row b{font-family:var(--serif);font-size:21px;font-weight:600;color:var(--gold-hi)}
 .price-row .dur{color:var(--ink)}
 .svc-note{
-  margin-top:56px;display:flex;align-items:center;gap:16px;justify-content:center;text-align:center;
-  font-size:13.5px;color:var(--ink);letter-spacing:.04em;
+  margin-top:56px;text-align:center;
+  font-size:13.5px;color:var(--ink);letter-spacing:.04em;line-height:2;
 }
 .svc-note b{color:var(--gold-hi);font-weight:500}
 .addon-band{margin-top:70px}
@@ -1516,7 +1537,7 @@ body.motion-paused .mq-track{animation-play-state:paused}
       </div>
     </div>
     <div class="svc-note" data-reveal>
-      <b>Insurance clients welcome</b> (<a href="/policies#insurance" style="color:var(--gold);border-bottom:1px solid var(--line)">Oakwood University WebTPA plans</a>) · Sessions by appointment ·
+      <b>Insurance clients welcome</b> (<a href="/policies#insurance" style="color:var(--gold);border-bottom:1px solid var(--line)">Oakwood University WebTPA and other plans that cover massage</a>) · HSA&nbsp;&amp;&nbsp;FSA cards accepted · Sessions by appointment ·
       <a href="#book" style="color:var(--gold);border-bottom:1px solid var(--line)">Book online</a>
     </div>
   </div>
@@ -1915,6 +1936,14 @@ body.motion-paused .mq-track{animation-play-state:paused}
         date and time.</p>
       </details>
       <details>
+        <summary>What are your hours?<i></i></summary>
+        <p>Gifted Touch is open by appointment only: Monday 12 to 5 pm, Tuesday through Thursday 8 am to 5 pm, and Friday 8 am to 1 pm. The studio is closed Saturday and Sunday. Book online anytime, or call or text 256.326.0890.</p>
+      </details>
+      <details>
+        <summary>Do you take insurance, HSA or FSA?<i></i></summary>
+        <p>Yes. HSA and FSA cards are accepted, and insurance clients are welcome, including eligible Oakwood University employees on WebTPA plans and other insurance plans that cover massage. Coverage varies by plan, so please check your benefits with your insurer before your visit.</p>
+      </details>
+      <details>
         <summary>What is your cancellation policy?<i></i></summary>
         <p>Life can be unpredictable. If you need to cancel or reschedule, please give at
         least 24 hours notice so another client can take the time. Late cancellations or
@@ -1946,7 +1975,7 @@ body.motion-paused .mq-track{animation-play-state:paused}
           </div>
           <div class="c-item">
             <span class="lbl">Hours</span>
-            <span class="val">By appointment<small>Studio sessions &amp; corporate events</small></span>
+            <span class="val">By appointment only<small>Monday 12 to 5 pm<br>Tuesday to Thursday 8 am to 5 pm<br>Friday 8 am to 1 pm</small><small>Studio sessions &amp; corporate events</small></span>
           </div>
           <div class="c-item">
             <span class="lbl">On Google</span>
