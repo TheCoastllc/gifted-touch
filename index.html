@@ -583,7 +583,7 @@ h1.play .br{animation:breathIn .5s .9s both}
 
 .hero-attrib{
   margin-top:36px;font-size:17px;line-height:1.7;color:var(--ink);max-width:44ch;
-  opacity:0;transform:translateY(18px);transition:opacity 1s .35s,transform 1s .35s;
+  opacity:0;transform:translateY(18px);transition:opacity .9s .15s,transform .9s .15s;
 }
 .hero-attrib.in{opacity:1;transform:none}
 .hero-ctas{display:flex;gap:18px;margin-top:44px;flex-wrap:wrap;opacity:0;transform:translateY(18px);transition:opacity 1s .5s,transform 1s .5s}
@@ -2070,7 +2070,7 @@ body.motion-paused .mq-track{animation-play-state:paused}
   }
   if(reduced){ lift(); }
   else{ /* lift once the page itself is ready; do not wait for every image */
-        var go=function(){ setTimeout(lift, 700); };
+        var go=function(){ setTimeout(lift, 500); };
         if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',go); else go();
         setTimeout(lift, 2400); } /* safety */
 
